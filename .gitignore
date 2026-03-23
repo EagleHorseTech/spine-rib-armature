@@ -1,0 +1,10 @@
+# FreeCAD backup files
+*.FCStd1
+*.FCBak
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# FreeCAD temp files
+*.lock
